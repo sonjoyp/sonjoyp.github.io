@@ -23,7 +23,7 @@ Before my Ph.D., I spent five years as a C++ software engineer at [CodeCrafters 
 
 - **September, 2026:** Presented our BrainPhone poster at the [Texas Security Workshop 2026](https://texassecurityworkshop.org/) at [The University of Texas at Dallas](https://www.utdallas.edu/).
 
-- **December, 2025:** Our paper *"[SoK: PHILTER: Uncovering Security and Functional Gaps in AI-based Phishing Website Detection Literature via an LLM-based Reasoning Framework](https://sonjoyp.github.io/assets/papers/SoK_PHILTER_Alam_2026.pdf)"* has been accepted to **35th USENIX Security Symposium, August 2026**.
+- **December, 2025:** Our paper *"[SoK: PHILTER: Uncovering Security and Functional Gaps in AI-based Phishing Website Detection Literature via an LLM-based Reasoning Framework](https://www.usenix.org/conference/usenixsecurity26/presentation/alam)"* has been accepted to **35th USENIX Security Symposium, August 2026**.
 
 - **September, 2025:** Our paper *"[Infrastructure Patterns in Toll Scam Domains: A Comprehensive Analysis of Cybercriminal Registration and Hosting Strategies](https://sonjoyp.github.io/assets/papers/Infrastructure_Toll_Scam_Munny_2025.pdf)"* has been accepted to **APWG’s Symposium on Electronic Crime Research (eCrime 2025)**.
 

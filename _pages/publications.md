@@ -15,11 +15,11 @@ Four more papers are under review. See also my [Google Scholar](https://scholar.
   In *[25th International Conference on Applied Cryptography and Network Security (ACNS)](https://acns2027.isg.rhul.ac.uk/)*, June/July 2027.
 
 ## 2026
-- **[SoK: PHILTER: Uncovering Security and Functional Gaps in AI-based Phishing Website Detection Literature via an LLM-based Reasoning Framework](https://sonjoyp.github.io/assets/papers/SoK_PHILTER_Alam_2026.pdf)**
+- **[SoK: PHILTER: Uncovering Security and Functional Gaps in AI-based Phishing Website Detection Literature via an LLM-based Reasoning Framework](https://www.usenix.org/conference/usenixsecurity26/presentation/alam)**
   
   _Mahbub Alam, Muhammad Lutfor Rahman, **Sonjoy Kumar Paul**, Amy W. Hays, Aftab Hussain, Md Imanul Huq, and Nitesh Saxena_
 
-  In *[35th USENIX Security Symposium](https://www.usenix.org/conference/usenixsecurity26)*, August 2026.
+  In *[35th USENIX Security Symposium](https://www.usenix.org/conference/usenixsecurity26)*, August 2026. [PDF](https://sonjoyp.github.io/assets/papers/SoK_PHILTER_Alam_2026.pdf)
 
 ## 2025
 - **[Infrastructure Patterns in Toll Scam Domains: A Comprehensive Analysis of Cybercriminal Registration and Hosting Strategies](https://sonjoyp.github.io/assets/papers/Infrastructure_Toll_Scam_Munny_2025.pdf)**
