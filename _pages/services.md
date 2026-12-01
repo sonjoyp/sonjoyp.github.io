@@ -11,7 +11,13 @@ author_profile: true
 
 ## Professional Service
 
-- [External Reviewer](https://docs.google.com/spreadsheets/d/13SeRMQIR4wsFn72BBJZG3wxBUW41Td6Q/edit?gid=48527255#gid=48527255&range=B1833:G1833), [The Web Conference (WWW)](https://www2026.thewebconf.org/), 2026
+- Reviewer, Long Papers, [The ACM Web Conference (WWW) 2027](https://www2027.thewebconf.org/)
+- Secondary Reviewer, [ACL Rolling Review (ARR)](https://aclrollingreview.org/), July 2026
+- External Reviewer, [The ACM Web Conference (WWW) 2026](https://www2026.thewebconf.org/)
+
+## Professional Membership
+
+- Member, [Association for Computing Machinery (ACM)](https://www.acm.org/), since January 2026
 
 ## Leadership
 

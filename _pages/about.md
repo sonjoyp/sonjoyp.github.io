@@ -19,9 +19,9 @@ Before my Ph.D., I spent five years as a C++ software engineer at [CodeCrafters 
 ## News
 - **November, 2026:** Our paper *"[BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets](https://arxiv.org/abs/2611.38468)"* has been accepted to **25th International Conference on Applied Cryptography and Network Security (ACNS 2027)**. Only 37 of 274 submissions were accepted (13.5% acceptance rate).
 
-- **October, 2026:** Presented our BrainPhone poster at the **[Texas A&M Global Cyber Research Institute Summit 2026](https://gcri.tamu.edu/)**.
+- **October, 2026:** Presented our BrainPhone poster at the [Texas A&M Global Cyber Research Institute Summit 2026](https://gcri.tamu.edu/).
 
-- **September, 2026:** Presented our BrainPhone poster at the **[Texas Security Workshop 2026](https://texassecurityworkshop.org/)** at [The University of Texas at Dallas](https://www.utdallas.edu/).
+- **September, 2026:** Presented our BrainPhone poster at the [Texas Security Workshop 2026](https://texassecurityworkshop.org/) at [The University of Texas at Dallas](https://www.utdallas.edu/).
 
 - **December, 2025:** Our paper *"[SoK: PHILTER: Uncovering Security and Functional Gaps in AI-based Phishing Website Detection Literature via an LLM-based Reasoning Framework](https://sonjoyp.github.io/assets/papers/SoK_PHILTER_Alam_2026.pdf)"* has been accepted to **35th USENIX Security Symposium, August 2026**.
 
