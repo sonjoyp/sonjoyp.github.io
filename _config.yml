@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "maroon" # custom Aggie Maroon theme (see _sass/theme/_maroon_light.scss / _maroon_dark.scss). Stock options: "default", "air", "sunrise", "mint", "dirt", "contrast"
-title                    : "Sonjoy's Homepage"
+title                    : "Sonjoy Kumar Paul"
 title_separator          : "-"
 name                     : &name "Sonjoy Kumar Paul"
-description              : &description "Ph.D. Student @Texas A&M"
+description              : &description "Sonjoy Kumar Paul is a Ph.D. student in Computer Science at Texas A&M University researching cybersecurity, cognitive security, and brainwave privacy."
 url                      : https://sonjoyp.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "sonjoyp/sonjoyp.github.io"
@@ -25,7 +25,7 @@ author:
   avatar           : "Sonjoy_Paul.jpg"
   name             : "Sonjoy Kumar Paul"
   pronouns         : # example: "she/her"  
-  bio              : "Computer Science Ph.D. Student"
+  bio              : "Computer Science Ph.D. Student · Security & Privacy Research"
   location         : "College Station, Texas"
   employer         : "Texas A&M University"
   uri              : # URL
@@ -130,7 +130,7 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : &sonjoy_k_paul
+  username               : "sonjoy_k_paul" # quoted string; a bare &name here is a YAML anchor and leaves this empty
 facebook:
   username               :
   app_id                 :
@@ -181,6 +181,14 @@ exclude:
   - README
   - tmp
   - vendor
+  # repo tooling, not site content (the talk map and the template's
+  # Markdown/BibTeX generators); keeps them out of the published site
+  - markdown_generator
+  - scripts
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
 keep_files:
   - .git
   - .svn

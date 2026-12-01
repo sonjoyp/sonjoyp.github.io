@@ -9,40 +9,22 @@ main:
     url: /publications/
 
   - title: "Education"
-    url: /education/    
+    url: /education/
 
-  - title: "Experiences"
+  - title: "Experience"
     url: /experiences/
 
   - title: "Projects"
     url: /projects/
 
   - title: "Skills"
-    url: /skills/  
- 
-  - title: "Honors & Activities"
+    url: /skills/
+
+  - title: "Honors & Service"
     url: /services/
 
   - title: "Contact"
-    url: /contact/   
-  
+    url: /contact/
+
   - title: "CV"
     url: /files/Sonjoy_Kumar_Paul_CV.pdf
-
-  # - title: "Talks"
-  #   url: /talks/    
-
-  # - title: "Teaching"
-  #   url: /teaching/    
-    
-  # - title: "Portfolio"
-  #   url: /portfolio/
-        
-  # - title: "Blog Posts"
-  #   url: /year-archive/
-    
-  # - title: "CV"
-  #   url: /cv/
-    
-  # - title: "Guide"
-  #   url: /markdown/

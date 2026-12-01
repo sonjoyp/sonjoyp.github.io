@@ -4,95 +4,38 @@ permalink: /projects/
 author_profile: true
 ---
 
-## Academic/Professional Projects
+Selected projects outside my papers. For research papers, see [Publications](/publications/).
 
-### 1. Machine Learning-Based Malware Detection and Attack Challenge
-*Multi-stage challenge on ML-based malware detection and adversarial evasion attacks.*  
-- Built ML models for malware detection with strict constraints (≤1GB RAM, ≤5s response).  
-- Developed evasive malware binaries to bypass detection, testing robustness of defense models.  
-- Explored both black-box and white-box attack/defense strategies.  
-- **URL:** [GitHub Repository](https://github.com/gnat-n/-ml-based-malware-defender-and-attack)
+## Machine Learning and Security Projects
 
----
+### TANGO: Translation-Based Data Augmentation for Low-Resource NLP
+- Performed large-scale data augmentation (**7.8M sentences across 65 languages**) for low-resource NLP and validated output quality with human evaluation studies.
+- Designed a prompt-based LLM evaluation framework (Llama-3.2-1B) that measures semantic preservation, error severity, and lexical diversity of augmented text.
 
-### 2. Improving CLIP Training (CSCE636 Deep Learning Project)
-*Deep Learning project on Contrastive Language-Image Pretraining (CLIP).*  
-- Implemented and compared **5 loss functions** (CLIP, SogCLR, CyCLIP, VICReg, OnlineCLR).  
-- Evaluated with **3 optimizers** (AdamW, SGD, Adam).  
-- Trained on **CC3M subset (100k)**; validated on MSCOCO & ImageNet.  
-- Results showed **CyCLIP with AdamW** achieved best average performance (16.9%).  
-- **Dataset:** CC3M, MSCOCO, ImageNet
+### Adversarial ML: Malware Detection and Evasion
+*Course project, CSCE 689: ML-Based Cyber Defenses*
+- Built malware classifiers under strict resource limits (≤1 GB RAM, ≤5 s per query).
+- Developed evasive malware binaries to bypass detection and test the robustness of defense models.
+- Explored both black-box and white-box attack and defense strategies.
+- [GitHub repository](https://github.com/gnat-n/-ml-based-malware-defender-and-attack)
 
----
+### Improving CLIP Training
+*Course project, CSCE 636: Deep Learning*
+- Compared five contrastive losses (CLIP, SogCLR, CyCLIP, VICReg, OnlineCLR) with three optimizers (AdamW, SGD, Adam), training on a 100k subset of CC3M and evaluating on MSCOCO and ImageNet.
+- **CyCLIP with AdamW** gave the best average performance (16.9%).
 
-### 3. Deep Learning Coursework Projects
-**Regression and Optimization**  
-- Ridge Regression & Lasso on **E2006-tfidf dataset**, with cross-validation and error curve analysis.  
-- Implemented **SGD for Logistic Regression** with step decay, cosine decay, and polynomial decay learning rate schedules.  
+### Software Security: Exploitation and Defense
+- Implemented attack chains against vulnerable C and C++ programs: buffer overflow, return-oriented programming (ROP), and format-string attacks.
+- Implemented runtime defenses: bounds checking, control-flow integrity (CFI), and software fault isolation (SFI).
+- Found vulnerabilities with fuzzing and symbolic execution, and reverse-engineered malware samples.
 
-**Logistic Regression & MNIST Classification**
-- Proved convexity of regularized logistic regression objective.  
-- Derived Lagrange dual for distributionally robust optimization.  
-- Built **multi-class logistic regression model** for MNIST with minibatch SGD, tested weight decay, and analyzed overfitting.  
+### Other Machine Learning Projects
+- **Robust classification on PneumoniaMNIST:** trained ResNet18 variants with AUROC/AUPRC-optimized losses (LibAUC) and data augmentation, comparing 12 setups for robustness and generalization.
+- **ResNet ablations on CIFAR-10:** wrote a data loader without torchvision and trained ResNet18 with and without residual connections and batch normalization to measure each component's effect on convergence and accuracy.
+- **NLP models (CSCE 638, Spring 2025):** byte-pair encoding, sinusoidal positional encodings, CNN and fine-tuned BERT classifiers on Yelp reviews, and an LSTM encoder–decoder with attention on Quora Question Pairs.
 
----
+## Earlier Projects
 
-### 4. Natural Language Processing Projects (CSCE638 NLP, Spring 2025)
-- **Tokenization & Byte-Pair Encoding:** Built subword vocabulary from text corpus.  
-- **Positional Encoding:** Constructed and visualized sinusoidal positional encodings.  
-- **Advanced Text Classification:** Built CNN and fine-tuned BERT on Yelp Reviews dataset with GloVe embeddings.  
-- **Seq2Seq with LSTM:** Implemented encoder-decoder with attention for Quora Question Pairs, with GloVe initialization and text generation.  
-
----
-
-### 5. Software Security Projects
-*Coursework projects using C, C++, and Python.*  
-- **Buffer Overflow & ROP Attacks:** Exploited vulnerable C programs to hijack control flow.  
-- **Format-String Attacks:** Crafted malicious `printf` payloads for information leaks.  
-- **Memory Protection (Bound Checking, CFI, SFI):** Implemented runtime defenses.  
-- **Fuzz Testing & Symbolic Execution:** Used fuzzers and symbolic execution tools to find vulnerabilities.  
-- **Malware Analysis:** Reverse-engineered and analyzed malicious binaries.  
-
----
-
-### 6. Configuring Hadoop Cluster and Executing Big Data Applications with Apache Spark
-- Configured a Hadoop cluster using HDFS and Spark.  
-- Implemented small-scale big data applications for distributed storage and parallel computation.  
-
----
-
-### 7. User Folder Migration
-- Built a **migration system** for 200+ enterprise clients, transitioning thousands of user reports, graphs, and imports into a new structure.  
-- Used **Blue-Green deployment** strategy to ensure zero downtime.  
-
----
-
-### 8. Enhancing Vending Machine Application with Microservices and Containerization
-- Refactored vending machine app into **microservices**.  
-- Used **Docker** for scalable deployment and management.  
-
----
-
-### 9. AI-Powered Reversi Game
-- Designed an AI-driven Reversi game with **Java Swing GUI**.  
-- Implemented **Alpha-Beta Pruning** algorithm for strategic computer moves.  
-
----
-
-### 10. 4-bit Computer System Design
-- Designed a **SAP-based 4-bit computer system**.  
-- Implemented **28 assembly instructions** and simulated in Proteus Design Suite.  
-
----
-
-### 11. Hall Management System
-- Built a hall office management system with:  
-  - **Desktop app:** Java Swing GUI.  
-  - **Web app:** Laravel + MySQL backend.  
-- Won **2nd Runner-up** at NSysS 2016 project show.  
-
----
-
-### 12. 29 Card Game
-- Multiplayer **29 card game** built using **Java multithreading + socket programming**.  
-- Implemented server-client model for real-time gameplay.  
+### Hall Management System
+- Desktop (Java Swing) and web (Laravel, MySQL) system for managing a university residence-hall office.
+- **2nd Runner-up**, Software Project Show, International Conference on Networking, Systems, and Security (NSysS), 2016.
