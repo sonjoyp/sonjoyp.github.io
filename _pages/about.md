@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Howdy! I am [Sonjoy Kumar Paul](https://www.linkedin.com/in/sonjoy-kumar-paul-9115b6b2/), a third-year Ph.D. student in Computer Science and Engineering at [Texas A&M University](https://www.tamu.edu/), advised by [Dr. Nitesh Saxena](https://nsaxena.engr.tamu.edu/) in the [Security and Privacy in Intelligent Emerging (computing and networking) Systems (SPIES) Lab](https://spies.engr.tamu.edu/). My research focuses on **cybersecurity, cognitive security, and brainwave privacy**. I design attacks and defenses at the boundary between human cognition and system security, including speech and identity inference from consumer brain–computer interface (BCI) headsets, detection of security-warning miscomprehension from gaze and cursor dynamics, and device-linking weaknesses in end-to-end encrypted (E2EE) messengers. My work has appeared at **USENIX Security** and **APWG eCrime**, with five more papers under review.
+Howdy! I am [Sonjoy Kumar Paul](https://www.linkedin.com/in/sonjoy-kumar-paul-9115b6b2/), a third-year Ph.D. student in Computer Science and Engineering at [Texas A&M University](https://www.tamu.edu/), advised by [Dr. Nitesh Saxena](https://nsaxena.engr.tamu.edu/) in the [Security and Privacy in Intelligent Emerging (computing and networking) Systems (SPIES) Lab](https://spies.engr.tamu.edu/). My research focuses on **cybersecurity, cognitive security, and brainwave privacy**. I design attacks and defenses at the boundary between human cognition and system security, including speech and identity inference from consumer brain–computer interface (BCI) headsets, detection of security-warning miscomprehension from gaze and cursor dynamics, and device-linking weaknesses in end-to-end encrypted (E2EE) messengers. My papers have been accepted at **USENIX Security**, **ACNS**, and **APWG eCrime**, with four more under review.
 
 Before my Ph.D., I spent five years as a C++ software engineer at [CodeCrafters International Ltd.](https://www.codecraftersintl.com/), most recently as Senior Software Engineer, building portfolio-management and credit-analysis software (a 2M+ line codebase) used by Fortune 500 firms. I hold a B.Sc. in Computer Science and Engineering from [Bangladesh University of Engineering and Technology (BUET)](https://www.buet.ac.bd/).
 
@@ -17,6 +17,8 @@ Before my Ph.D., I spent five years as a C++ software engineer at [CodeCrafters 
 </div>
 
 ## News
+- **November, 2026:** Our paper *"[BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets](https://arxiv.org/abs/2611.38468)"* has been accepted to **25th International Conference on Applied Cryptography and Network Security (ACNS 2027)**. Only 37 of 274 submissions were accepted (13.5% acceptance rate).
+
 - **October, 2026:** Presented our BrainPhone poster at the **[Texas A&M Global Cyber Research Institute Summit 2026](https://gcri.tamu.edu/)**.
 
 - **September, 2026:** Presented our BrainPhone poster at the **[Texas Security Workshop 2026](https://texassecurityworkshop.org/)** at [The University of Texas at Dallas](https://www.utdallas.edu/).

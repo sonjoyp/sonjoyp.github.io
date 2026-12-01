@@ -5,6 +5,13 @@ permalink: /publications/
 author_profile: true
 ---
 
+## 2027
+- **[BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets](https://arxiv.org/abs/2611.38468)**
+  
+  *Anuradha Mandal, Cagri Arisoy, Sonjoy Kumar Paul, and Nitesh Saxena*
+
+  In *[25th International Conference on Applied Cryptography and Network Security (ACNS)](https://acns2027.isg.rhul.ac.uk/)*, June/July 2027.
+
 ## 2026
 - **[SoK: PHILTER: Uncovering Security and Functional Gaps in AI-based Phishing Website Detection Literature via an LLM-based Reasoning Framework](https://sonjoyp.github.io/assets/papers/SoK_PHILTER_Alam_2026.pdf)**
   
