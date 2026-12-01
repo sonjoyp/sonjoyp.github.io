@@ -17,6 +17,6 @@ Email is the best way to reach me, including about internship opportunities.
 
 ## Online
 
-- [LinkedIn](https://www.linkedin.com/in/sonjoy-k-paul/)
+- [LinkedIn](https://www.linkedin.com/in/sonjoy-kumar-paul-9115b6b2/)
 - [GitHub](https://github.com/sonjoyp)
 - [Google Scholar](https://scholar.google.com/citations?user=PA7abGIAAAAJ)
