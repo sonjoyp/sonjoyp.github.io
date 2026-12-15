@@ -12,7 +12,7 @@ Four more papers are under review. See also my [Google Scholar](https://scholar.
   
   _Anuradha Mandal, Cagri Arisoy, **Sonjoy Kumar Paul**, and Nitesh Saxena_
 
-  In *[25th International Conference on Applied Cryptography and Network Security (ACNS)](https://acns2027.isg.rhul.ac.uk/)*, June/July 2027.
+  In *[25th International Conference on Applied Cryptography and Network Security (ACNS)](https://acns2027.isg.rhul.ac.uk/)*, June/July 2027. [Media coverage](/#media-coverage)
 
 ## 2026
 - **[SoK: PHILTER: Uncovering Security and Functional Gaps in AI-based Phishing Website Detection Literature via an LLM-based Reasoning Framework](https://www.usenix.org/conference/usenixsecurity26/presentation/alam)**
