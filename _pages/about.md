@@ -28,3 +28,11 @@ Before my Ph.D., I spent five years as a C++ software engineer at [CodeCrafters 
 - **September, 2025:** Our paper *"[Infrastructure Patterns in Toll Scam Domains: A Comprehensive Analysis of Cybercriminal Registration and Hosting Strategies](https://sonjoyp.github.io/assets/papers/Infrastructure_Toll_Scam_Munny_2025.pdf)"* has been accepted to **APWG’s Symposium on Electronic Crime Research (eCrime 2025)**.
 
 - **January, 2024:** Started my Ph.D. in Computer Science at [Texas A&M University](https://www.tamu.edu/), advised by [Dr. Nitesh Saxena](https://nsaxena.engr.tamu.edu/).
+
+## Media Coverage
+
+### [BrainPhone](https://arxiv.org/abs/2611.38468) (ACNS 2027)
+- [D8](https://de8.mx/ciencia/audifonos-cerebrales-filtran-digitos-y-voz): "Audífonos cerebrales filtran dígitos y voz" (in Spanish)
+- [inve.labs](https://www.instagram.com/reel/Dgpqu47PvuI/) (Instagram reel)
+- [BedrockNews](https://bedrocknews.com/article/arxiv/2611.38468v1) (arXiv research digest)
+- [Moonlight](https://www.themoonlight.io/en/review/brainphone-a-passive-side-channel-attack-for-speech-and-identity-inference-using-consumer-bci-headsets) (AI-written paper review; also in [Traditional Chinese](https://www.themoonlight.io/tw/review/brainphone-a-passive-side-channel-attack-for-speech-and-identity-inference-using-consumer-bci-headsets))

@@ -138,6 +138,14 @@ body {
     color: var(--maroon-text);
   }
 
+  /* The masthead is position:fixed, so jumping to a heading anchor (e.g.
+     Publications' link to /#media-coverage) would put the heading under the
+     bar. Stop the scroll one bar-height (plus breathing room) short. */
+  h2,
+  h3 {
+    scroll-margin-top: calc(#{$masthead-height} + 1em);
+  }
+
   a {
     text-decoration-color: var(--maroon-accent);
     text-underline-offset: 2px;
