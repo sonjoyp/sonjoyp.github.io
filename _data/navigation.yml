@@ -4,12 +4,14 @@
 # links. Removing a link prevents it from showing in the header, but does not
 # prevent it from being included in the site.
 
+#
+# Education, Skills and Honors & Service are sections of the Experience page,
+# and Contact is a section of the homepage; their old URLs redirect there
+# (see the stub pages in _pages/).
+
 main:
   - title: "Publications"
     url: /publications/
-
-  - title: "Education"
-    url: /education/
 
   - title: "Experience"
     url: /experiences/
@@ -17,14 +19,8 @@ main:
   - title: "Projects"
     url: /projects/
 
-  - title: "Skills"
-    url: /skills/
-
-  - title: "Honors & Service"
-    url: /services/
-
   - title: "Contact"
-    url: /contact/
+    url: /#contact
 
   - title: "CV"
     url: /files/Sonjoy_Kumar_Paul_CV.pdf

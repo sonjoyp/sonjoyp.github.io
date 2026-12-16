@@ -12,11 +12,18 @@ Howdy! I am [Sonjoy Kumar Paul](https://www.linkedin.com/in/sonjoy-kumar-paul-91
 
 Before my Ph.D., I spent five years as a C++ software engineer at [CodeCrafters International Ltd.](https://www.codecraftersintl.com/), most recently as Senior Software Engineer, building portfolio-management and credit-analysis software (a 2M+ line codebase) used by Fortune 500 firms. I hold a B.Sc. in Computer Science and Engineering from [Bangladesh University of Engineering and Technology (BUET)](https://www.buet.ac.bd/).
 
-<div class="callout">
-<strong>🔍 Seeking internship/co-op opportunities for Spring or Summer 2027</strong> in security research, usable security, and applied ML. My <a href="/files/Paul_Sonjoy_Resume.pdf">résumé</a> and <a href="/files/Sonjoy_Kumar_Paul_CV.pdf">CV</a> are available here. If you are hiring or interested in collaborating, please <a href="mailto:skpaul@tamu.edu">get in touch</a>.
+<div class="callout callout--cta">
+<p><strong><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Seeking internship/co-op opportunities for Spring or Summer 2027</strong> in security research, usable security, and applied ML. My <a href="/files/Paul_Sonjoy_Resume.pdf">résumé</a> and <a href="/files/Sonjoy_Kumar_Paul_CV.pdf">CV</a> are available here. If you are hiring or interested in collaborating, please <a href="mailto:skpaul@tamu.edu">get in touch</a>.</p>
+<div class="cta-row">
+  <a class="btn" href="/files/Paul_Sonjoy_Resume.pdf"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Résumé (PDF)</a>
+  <a class="btn btn--inverse" href="/files/Sonjoy_Kumar_Paul_CV.pdf"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> CV (PDF)</a>
+  <a class="btn btn--inverse" href="mailto:skpaul@tamu.edu"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email me</a>
+</div>
 </div>
 
 ## News
+
+<div class="news" markdown="1">
 - **November, 2026:** Our paper *"[BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets](https://arxiv.org/abs/2611.38468)"* has been accepted to **25th International Conference on Applied Cryptography and Network Security (ACNS 2027)**. Only 37 of 274 submissions were accepted (13.5% acceptance rate).
 
 - **October, 2026:** Presented our BrainPhone poster at the [Texas A&M Global Cyber Research Institute Summit 2026](https://gcri.tamu.edu/).
@@ -29,6 +36,8 @@ Before my Ph.D., I spent five years as a C++ software engineer at [CodeCrafters 
 
 - **January, 2024:** Started my Ph.D. in Computer Science at [Texas A&M University](https://www.tamu.edu/), advised by [Dr. Nitesh Saxena](https://nsaxena.engr.tamu.edu/).
 
+</div>
+
 ## Media Coverage
 
 ### [BrainPhone](https://arxiv.org/abs/2611.38468) (ACNS 2027)
@@ -36,3 +45,15 @@ Before my Ph.D., I spent five years as a C++ software engineer at [CodeCrafters 
 - [inve.labs](https://www.instagram.com/reel/Dgpqu47PvuI/) (Instagram reel)
 - [BedrockNews](https://bedrocknews.com/article/arxiv/2611.38468v1) (arXiv research digest)
 - [Moonlight](https://www.themoonlight.io/en/review/brainphone-a-passive-side-channel-attack-for-speech-and-identity-inference-using-consumer-bci-headsets) (AI-written paper review; also in [Traditional Chinese](https://www.themoonlight.io/tw/review/brainphone-a-passive-side-channel-attack-for-speech-and-identity-inference-using-consumer-bci-headsets))
+
+## Contact {#contact}
+
+Email is the best way to reach me, including about internship opportunities.
+
+<div class="contact-list" markdown="1">
+- **Work email:** [skpaul@tamu.edu](mailto:skpaul@tamu.edu)
+- **Personal email:** [sonjoy.k.paul@gmail.com](mailto:sonjoy.k.paul@gmail.com)
+- **Office:** [L.F. Peterson Building 230, 435 Nagle St, College Station, TX 77843](https://maps.app.goo.gl/ALbZdwMLnpJv7zp16)
+- **Online:** [LinkedIn](https://www.linkedin.com/in/sonjoy-kumar-paul-9115b6b2/) · [GitHub](https://github.com/sonjoyp) · [Google Scholar](https://scholar.google.com/citations?user=PA7abGIAAAAJ)
+
+</div>

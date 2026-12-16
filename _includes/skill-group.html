@@ -1,0 +1,22 @@
+{% comment %}
+  One skill category: a label followed by its items as chips (styled in
+  _sass/_custom.scss, .skill-group).
+
+  Usage:
+    {% include skill-group.html name="ML/AI Libraries" items="PyTorch; TensorFlow; NumPy" %}
+
+  Items are separated by semicolons, not commas, because some items contain
+  commas, e.g. "Defenses (CFI, Bounds Checking, Software Fault Isolation)".
+{% endcomment %}
+<div class="skill-group">
+  <div class="skill-group__name">{{ include.name | escape }}</div>
+  <ul class="skill-group__items">
+    {%- assign skill_items = include.items | split: ";" -%}
+    {%- for skill in skill_items -%}
+      {%- assign skill = skill | strip -%}
+      {%- if skill != "" %}
+    <li>{{ skill | escape }}</li>
+      {%- endif -%}
+    {%- endfor %}
+  </ul>
+</div>

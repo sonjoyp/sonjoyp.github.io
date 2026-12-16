@@ -92,6 +92,24 @@ body {
 
 /* social / contact links in the sidebar */
 .author__urls {
+  /* upstream sets nowrap, which clips "College Station, Texas" and
+     "Texas A&M University" in the narrow sidebar at ~1024px; wrap with a
+     hanging indent so the icon column stays clear. Only in sidebar mode:
+     the small-screen "Contact" dropdown sizes itself to nowrap text. */
+  @include breakpoint($large) {
+    li {
+      padding-left: 1.65em;
+      text-indent: -1.65em;
+      white-space: normal;
+    }
+
+    /* the icons are inline-blocks, which would inherit the negative indent
+       and shift each glyph inside its box */
+    li i {
+      text-indent: 0;
+    }
+  }
+
   a:hover {
     color: var(--maroon-accent);
     text-decoration: none;
@@ -138,21 +156,54 @@ body {
     color: var(--maroon-text);
   }
 
-  /* The masthead is position:fixed, so jumping to a heading anchor (e.g.
-     Publications' link to /#media-coverage) would put the heading under the
-     bar. Stop the scroll one bar-height (plus breathing room) short. */
-  h2,
-  h3 {
-    scroll-margin-top: calc(#{$masthead-height} + 1em);
+  /* date/location line under an entry heading (Experience, Leadership) */
+  h4 {
+    margin-top: 0.25em;
+    color: var(--global-text-color-light);
+    font-size: $type-size-6;
+    font-weight: 600;
+    letter-spacing: 0.02em;
   }
 
+  /* Body links keep an underline (color alone doesn't separate maroon links
+     from dark text enough for accessibility), but a thin, faded one that
+     firms up on hover. The plain color is a fallback for browsers without
+     color-mix(). */
   a {
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
     text-decoration-color: var(--maroon-accent);
-    text-underline-offset: 2px;
+    text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
 
     &:hover {
-      text-decoration-color: var(--maroon-accent);
+      text-decoration-color: currentColor;
     }
+  }
+}
+
+/* The masthead is position:fixed, so jumping to a heading anchor (e.g.
+   Publications' link to /#media-coverage) would hide the heading under the
+   bar. Upstream offsets headings by exactly the bar height; add breathing
+   room. Same selector as upstream's _page.scss so this later rule wins. */
+.page__content,
+.archive {
+  :is(h1, h2, h3, h4, h5, h6)[id] {
+    scroll-margin-block-start: calc(#{$masthead-height} + 1em);
+  }
+
+  /* Heading permalinks (kramdown header_links + upstream's _page.scss) show
+     on hover, but upstream leaves them permanently visible on touch
+     screens, which puts a chain icon after every role, degree and date line
+     on phones. Keep them for mouse users only, and never on the h4 date
+     lines, which are not useful link targets. */
+  @media (hover: none) {
+    :is(h1, h2, h3, h4, h5, h6)[id] > a[href^="#"]:empty {
+      display: none;
+    }
+  }
+
+  h4[id] > a[href^="#"]:empty {
+    display: none;
   }
 }
 
@@ -257,6 +308,339 @@ body {
 
   a {
     color: var(--global-link-color);
+  }
+}
+
+/* homepage availability notice: text plus a row of action buttons */
+.callout--cta {
+  padding: 1em 1.2em;
+  border-radius: 6px;
+
+  p {
+    margin: 0 0 0.8em;
+  }
+
+  .fa-briefcase {
+    margin-right: 0.3em;
+    color: var(--maroon-text);
+  }
+}
+
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    margin: 0;
+    padding: 0.55em 1.05em;
+    border-radius: 6px;
+    font-size: 0.8em;
+    text-decoration: none;
+  }
+
+  /* outline buttons sit on the tinted callout, so give them a solid face */
+  .btn--inverse {
+    background-color: var(--maroon-surface);
+  }
+}
+
+/*
+   Section chips at the top of a long page (Experience)
+   ========================================================================== */
+
+.section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin: 0 0 1.75em;
+
+  a {
+    padding: 0.3em 0.9em;
+    color: var(--maroon-text);
+    font-size: 0.8em;
+    font-weight: 600;
+    text-decoration: none;
+    background: var(--maroon-surface);
+    border: 1px solid var(--global-border-color);
+    border-radius: 999px;
+    transition: $global-transition;
+
+    &:hover,
+    &:focus-visible {
+      color: #fff;
+      background: var(--maroon);
+      border-color: var(--maroon);
+    }
+  }
+}
+
+/* entry headings on the Experience page get room between entries */
+.page__content h2 + h3,
+.page__content h3 {
+  margin-top: 1.6em;
+}
+
+.page__content h2 + h3 {
+  margin-top: 1em;
+}
+
+/*
+   News: a compact timeline instead of a loose bulleted list
+   ========================================================================== */
+
+.news {
+  ul {
+    /* left margin keeps the timeline dots inside the text column */
+    margin: 0 0 0 7px;
+    padding: 0;
+    list-style: none;
+    border-left: 2px solid var(--global-border-color);
+  }
+
+  li {
+    position: relative;
+    margin: 0;
+    padding: 0 0 1em 1.25em;
+
+    /* timeline dot */
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0.5em;
+      left: -7px;
+      width: 12px;
+      height: 12px;
+      background: var(--global-bg-color);
+      border: 2px solid var(--maroon);
+      border-radius: 50%;
+    }
+
+    &:last-child {
+      padding-bottom: 0;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    /* the leading date */
+    p > strong:first-child {
+      color: var(--maroon-text);
+    }
+
+    /* paper titles: upright, the quotes already mark them */
+    em {
+      font-style: normal;
+    }
+  }
+}
+
+/*
+   Publications: one card per paper, with a venue badge and link buttons
+   ========================================================================== */
+
+.pub-list {
+  ul {
+    margin: 0 0 1.5em;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    margin: 0 0 1em;
+    padding: 1em 1.25em;
+    background: var(--maroon-surface);
+    border: 1px solid var(--global-border-color);
+    border-left: 3px solid var(--maroon);
+    border-radius: 8px;
+    box-shadow: 0 2px 10px var(--maroon-tint);
+
+    p {
+      margin: 0 0 0.4em;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+      font-size: 0.9em;
+    }
+
+    /* title */
+    p:first-child a {
+      color: var(--global-text-color);
+      text-decoration: none;
+
+      &:hover {
+        color: var(--maroon-accent);
+        text-decoration: underline;
+      }
+    }
+
+    /* author line */
+    p:nth-child(2) {
+      color: var(--global-text-color-light);
+      font-size: 0.92em;
+
+      em {
+        font-style: normal;
+      }
+
+      strong {
+        color: var(--global-text-color);
+      }
+    }
+  }
+}
+
+.pub-venue {
+  display: inline-block;
+  margin-right: 0.45em;
+  padding: 0.15em 0.55em;
+  color: #fff;
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  vertical-align: 0.15em;
+  background: var(--maroon);
+  border-radius: 4px;
+}
+
+.page__content a.pub-link {
+  display: inline-block;
+  margin: 0.3em 0.3em 0 0;
+  padding: 0.05em 0.65em;
+  color: var(--maroon-text);
+  font-size: 0.88em;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid var(--global-border-color);
+  border-radius: 999px;
+  transition: $global-transition;
+
+  &:hover,
+  &:focus-visible {
+    color: #fff;
+    background: var(--maroon);
+    border-color: var(--maroon);
+  }
+}
+
+/*
+   Education: institution logo beside the degree details
+   ========================================================================== */
+
+.edu-entry {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 0 1.1em;
+  align-items: start;
+  margin: 1.4em 0;
+
+  /* kramdown wraps the logo link in a paragraph */
+  > p {
+    margin: 0;
+  }
+
+  /* logos sit on a white tile so maroon marks stay visible in dark mode */
+  .edu-logo {
+    display: block;
+    width: 72px;
+    height: 72px;
+    padding: 8px;
+    background: #fff;
+    border: 1px solid var(--global-border-color);
+    border-radius: 10px;
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  .edu-body {
+    h3 {
+      margin: 0 0 0.25em;
+    }
+
+    p {
+      margin: 0;
+    }
+  }
+
+  @media (max-width: $small) {
+    grid-template-columns: 52px 1fr;
+
+    .edu-logo {
+      width: 52px;
+      height: 52px;
+      padding: 5px;
+    }
+  }
+}
+
+/*
+   Skills: category label plus chips (_includes/skill-group.html)
+   ========================================================================== */
+
+.skill-group {
+  display: grid;
+  grid-template-columns: 11.5em 1fr;
+  gap: 0.35em 1em;
+  padding: 0.7em 0;
+  border-bottom: 1px solid var(--global-border-color);
+
+  &:last-of-type {
+    border-bottom: 0;
+  }
+
+  &__name {
+    padding-top: 0.15em;
+    color: var(--maroon-text);
+    font-size: 0.9em;
+    font-weight: 700;
+  }
+
+  &__items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4em;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+      margin: 0;
+      padding: 0.15em 0.7em;
+      font-size: 0.82em;
+      background: var(--maroon-callout-bg);
+      border: 1px solid var(--global-border-color);
+      border-radius: 999px;
+    }
+  }
+
+  /* below ~1200px the sidebar squeezes the content column, so put the label
+     above its chips instead of beside them */
+  @media (max-width: 1199px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*
+   Homepage contact details
+   ========================================================================== */
+
+.contact-list ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    margin: 0.35em 0;
   }
 }
 
