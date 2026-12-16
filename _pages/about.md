@@ -44,6 +44,9 @@ Before my Ph.D., I spent five years as a C++ software engineer at [CodeCrafters 
 - [D8](https://de8.mx/ciencia/audifonos-cerebrales-filtran-digitos-y-voz): "Audífonos cerebrales filtran dígitos y voz" (in Spanish)
 - [inve.labs](https://www.instagram.com/reel/Dgpqu47PvuI/) (Instagram reel)
 - [BedrockNews](https://bedrocknews.com/article/arxiv/2611.38468v1) (arXiv research digest)
+- [ArxivLens](https://arxivlens.com/paperview/details/brainphone-a-passive-side-channel-attack-for-speech-and-identity-inference-using-consumer-bci-headsets-59d1bc419c359e83) (AI-written research digest)
+- [AIPapers.ai](https://aipapers.ai/paper/27148099) (AI-written research digest)
+- [ZeroHour](https://zerohour.day/item/c9cd2990e6d6246dd4b2ed3ec26ca7df7dfc7562) (AI-written research digest)
 - [Moonlight](https://www.themoonlight.io/en/review/brainphone-a-passive-side-channel-attack-for-speech-and-identity-inference-using-consumer-bci-headsets) (AI-written paper review; also in [Traditional Chinese](https://www.themoonlight.io/tw/review/brainphone-a-passive-side-channel-attack-for-speech-and-identity-inference-using-consumer-bci-headsets))
 
 ## Contact {#contact}
