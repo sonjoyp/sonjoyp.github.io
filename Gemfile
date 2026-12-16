@@ -1,13 +1,21 @@
 source 'https://rubygems.org'
 
 group :jekyll_plugins do
-  gem 'jekyll'
+  gem 'jekyll', '~> 4.4.1'
   gem 'jekyll-feed'
   gem 'jekyll-sitemap'
   gem 'jekyll-redirect-from'
+  gem 'jekyll-gist'
+  gem 'jekyll-paginate'
   gem 'jemoji'
-  gem 'webrick', '~> 1.8'
 end
 
-gem 'github-pages'
-gem 'connection_pool', '2.5.0'
+gem 'kramdown', '>= 2.5'
+gem 'kramdown-parser-gfm'
+
+# Windows has no zoneinfo files, so Jekyll needs tzinfo-data there to honor
+# `timezone` in _config.yml (the build otherwise fails with
+# TZInfo::DataSourceNotFound). Same block as `jekyll new`; ignored on Linux CI.
+platforms :mingw, :x64_mingw, :mswin, :jruby do
+  gem 'tzinfo-data'
+end
