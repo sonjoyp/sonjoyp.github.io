@@ -43,6 +43,7 @@ Before my Ph.D., I spent five years as a C++ software engineer at [CodeCrafters 
 ### [BrainPhone](https://arxiv.org/abs/2611.38468) (ACNS 2027)
 - [D8](https://de8.mx/ciencia/audifonos-cerebrales-filtran-digitos-y-voz): "Audífonos cerebrales filtran dígitos y voz" (in Spanish)
 - [inve.labs](https://www.instagram.com/reel/Dgpqu47PvuI/) (Instagram reel)
+- [arXiv Sound](https://x.com/ArxivSound/status/2127753110491922730) (cs.SD paper feed on X)
 - [Cryptography and Security Papers](https://x.com/FSFG/status/2127912253357756489) (cs.CR paper feed on X)
 - [BedrockNews](https://bedrocknews.com/article/arxiv/2611.38468v1) (arXiv research digest)
 - [ArxivLens](https://arxivlens.com/paperview/details/brainphone-a-passive-side-channel-attack-for-speech-and-identity-inference-using-consumer-bci-headsets-59d1bc419c359e83) (AI-written research digest)
